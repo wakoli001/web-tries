@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="cover page">
+         <title>
+            mycard
+         </title>
+    </head>
+
+    <body style="background-color: whitesmoke;">
+        <header>
+        <nav style="color: aliceblue;background-color: brown;text-align: center;font-size: xx-large;">
+            <!--creating the navigation panel-->
+            <h1 style="display: ruby-text;font-family: Georgia, 'Times New Roman', Times, serif;font-display: block;font-size: xx-large;">
+                THE YOUNG CODERS CLUBS AND SOCIETIES
+            </h1><br>
+            <img src="Screenshot 2026-12-05 211009.png" alt="A logo" height="100" ><br>
+            <p>Lo Qiero</p>
+            
+              <a href="#Home">Home </a>|
+                <a href="#About">About</a>|
+                <a href="#Contact">Contact Us</a>
+        </nav>
+    </header>
+
+        <main style="color: black;text-align: center;padding: auto;background-color: burlywood;margin: auto;max-width: 600;">
+            <h2>
+                Welcome to our society
+            </h2>
+            <h3><b><i>The environment you are discormfort is your place</i></b></h3>
+            <p>Kill the boy in you and let the spirit of coding alway manipulate you</p>
+            <h2>The ultimate life of a coder looks like</h2>
+            <img src="cde.png" alt="A code language" width="800" height="600" ><br>
+            <p><b>never allow a problem lack a solution</b></p>
+            upload your code on <a href="https://www.github.com/wakoli001"> Github page</a> with us<br>
+
+            It all starts when you see a <a href="https://www.google.com">google Homepage</a> on your computer<br>
+        </main><hr>
+
+        <footer style="text-align: center;padding: 10px;background-color: brown;color: white;">
+
+            <p>
+                copyright@ 2026
+            </p>
+            <p>
+                devlopershub
+            </p>
+
+        </footer>
+    </body>
+</html>
